@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>For You ❤️</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      background: #ffdde1;
+      text-align: center;
+      font-family: Arial;
+      padding-top: 80px;
+    }
+    h1 { font-size: 36px; }
+    p { font-size: 20px; }
+    button {
+      padding: 15px 30px;
+      font-size: 18px;
+      border-radius: 25px;
+      border: none;
+      background: #ff3366;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Hey ❤️</h1>
+  <p id="msg">I have something to tell you…</p>
+
+  <button onclick="showLove()">Tap here 💌</button>
+
+  <script>
+    function showLove() {
+      document.getElementById("msg").innerHTML =
+        "Will you be my Valentine? 🌹💖";
+    }
+  </script>
+
+</body>
+</html>
